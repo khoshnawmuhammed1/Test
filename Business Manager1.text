@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="ku">
+<head>
+    <meta charset="UTF-8">
+    <title>Business Manager - Muhammed Khoshnaw</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', sans-serif;
+            background: linear-gradient(to right, #e3f2fd, #ffffff);
+            margin: 0;
+            padding: 0;
+            color: #333;
+        }
+        header {
+            background-color: #1a73e8;
+            color: white;
+            padding: 30px 20px;
+            text-align: center;
+        }
+        header h1 {
+            margin: 0;
+            font-size: 32px;
+        }
+        header p {
+            font-size: 18px;
+            margin-top: 10px;
+        }
+        main {
+            padding: 40px 20px;
+            max-width: 900px;
+            margin: auto;
+        }
+        h2 {
+            color: #0b5394;
+            font-size: 24px;
+            margin-top: 40px;
+            border-bottom: 2px solid #1a73e8;
+            padding-bottom: 5px;
+        }
+        ul {
+            background-color: #ffffff;
+            border-left: 4px solid #1a73e8;
+            padding: 20px;
+            list-style-type: square;
+            box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+        }
+        li {
+            margin-bottom: 12px;
+            font-size: 16px;
+        }
+        strong {
+            color: #d32f2f;
+        }
+        img {
+            display: block;
+            margin: 40px auto;
+            max-width: 100%;
+            height: auto;
+            border-radius: 10px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+        }
+        footer {
+            text-align: center;
+            padding: 20px;
+            background-color: #f0f4f8;
+            font-size: 14px;
+            color: #777;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Ali Khoshnaw</h1>
+        <p>Business Manager | Vision, Strategy & Leadership</p>
+    </header>
+
+    <main>
+        <p>To be a successful business manager, it's not just about supervising tasks—it's about inspiring others, managing strategically, and fostering long-term growth.</p>
+        <p>Here’s what makes outstanding managers stand out:</p>
+
+        <h2>Core Qualities of a Successful Business Manager</h2>
+        <ul>
+            <li><strong>Vision and Strategy:</strong> Aligning team goals with the company mission and anticipating challenges.</li>
+            <li><strong>Effective Communication:</strong> Listening actively and creating open dialogue.</li>
+            <li><strong>Empathy and Emotional Intelligence:</strong> Building trust through understanding.</li>
+            <li><strong>Decisiveness:</strong> Making timely, informed decisions.</li>
+            <li><strong>Accountability:</strong> Encouraging ownership and responsibility.</li>
+            <li><strong>Adaptability:</strong> Leading flexibly in dynamic environments.</li>
+        </ul>
+		
+		<img src="Business Manager.jpg" alt="Business Manager">
+		
+        <h2>Habits of Highly Effective Managers</h2>
+        <ul>
+            <li><strong>Lead by Example:</strong> Model the behavior you expect.</li>
+            <li><strong>Celebrate Wins:</strong> Recognize achievements to boost morale.</li>
+            <li><strong>Support Growth:</strong> Invest in employee development.</li>
+            <li><strong>Stay Curious:</strong> Ask questions and keep learning.</li>
+        </ul>
+
+        
+    </main>
+
+    <footer>
+        &copy; 2025 Muhammed Khoshnaw. All rights reserved.
+    </footer>
+</body>
+</html>
